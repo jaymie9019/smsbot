@@ -1,0 +1,38 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Signing files
+*.keystore
+*.jks
+keystore.properties
+
+.claude/
+.idea
+CLAUDE.md
+
+
+# Android / Gradle common ignores
+**/build/
+.kotlin/
+*.apk
+*.ap_
+*.aab
+*.hprof
+
+# Editors
+.vscode/
+.history/
+Thumbs.db

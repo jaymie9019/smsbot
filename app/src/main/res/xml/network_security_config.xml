@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- 允许明文通信 - 适用于开发和生产环境 -->
+    <!-- 支持HTTP/WebSocket连接到内网和自定义服务器 -->
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <!-- 信任系统证书 -->
+            <certificates src="system"/>
+            <!-- 信任用户添加的证书 -->
+            <certificates src="user"/>
+        </trust-anchors>
+    </base-config>
+
+    <!-- 允许所有IP地址的WebSocket/HTTP明文通信 -->
+    <!-- 这样配置支持任何IP地址的ws://连接 -->
+    <!-- 注意：生产环境建议使用wss://加密连接 -->
+</network-security-config>
